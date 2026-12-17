@@ -126,6 +126,10 @@ Scripts in `scripts/` run in alphabetical order during sync. They:
 - Claude Code loads skills from `.claude/skills/`; Codex and other agents use `.agents/skills/`. `templates/.agents/skills` is a symlink, so there is one source here and actions-sync writes real copies to both locations downstream.
 - In `AGENTS.md`, keep Elixir module attributes in backticks (`` `@doc` ``). Claude Code treats a bare `@path` as a file import.
 
+### Community Health Files
+
+Do not add `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SUPPORT.md`, `FUNDING.yml` or issue/PR templates to `templates/`. GitHub serves them as defaults from the organization's public `beam-community/.github` repository, which also covers repositories that are not on common-config. `LICENSE` and `CODEOWNERS` cannot be organization defaults, so they stay here.
+
 ### Modifying CI Workflows
 
 Workflow templates in `templates/.github/workflows/` support conditionals:
